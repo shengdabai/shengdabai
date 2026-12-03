@@ -28,7 +28,7 @@ Four flagship projects that best capture how I think, build with AI, and share i
     <td width="50%" valign="top">
       <sub><b>02 · AI WORKFLOW TOOLBOX</b></sub>
       <h3>🧰 <a href="https://github.com/shengdabai/Tony-Claude-Code-Skills">Tony-Claude-Code-Skills</a></h3>
-      <p><b>320+ curated &amp; custom Claude Code skills, 9 agents, 39 commands &amp; a Codex bridge.</b></p>
+      <p><b>Curated and custom Claude Code skills, standalone agents and commands, and guides for collaborating with Codex.</b></p>
       <p>The battle-tested local AI workbench behind 75+ public repos — sanitized configs, MCP setups, and one-script install ready to adopt or adapt.</p>
       <p>👉 <a href="https://github.com/shengdabai/Tony-Claude-Code-Skills#quick-start"><b>Explore &amp; install skills →</b></a></p>
       <p><code>Claude Code</code> <code>Codex</code> <code>Agent Skills</code> <code>MCP</code></p>
@@ -141,7 +141,7 @@ I started teaching in **2018** and have spent the years since working across alm
 | [NLPM](https://github.com/shengdabai/NLPM) · [docs](https://shengdabai.github.io/NLPM/) | Fork of `xiaolai/nlpm` adding `/nlpm:advise` (36 product-readiness rules `P01–P36`) &amp; deterministic evidence verifier (`nlpm-advise-verify`) |
 | [CC-Eval](https://github.com/shengdabai/CC-Eval) | 28-case (19 train / 9 test) eval suite measuring cost vs. task accuracy across Claude Code model×effort settings |
 | [AgentProof](https://github.com/shengdabai/AgentProof) | Local-first snapshot, acceptance check &amp; verifiable evidence pack for AI-assisted code changes |
-| [Tony-Claude-Code-Skills](https://github.com/shengdabai/Tony-Claude-Code-Skills) | 320+ curated &amp; custom Claude Code skills, 9 agents, 39 commands, sanitized configs &amp; a Codex bridge |
+| [Tony-Claude-Code-Skills](https://github.com/shengdabai/Tony-Claude-Code-Skills) | Curated and custom Claude Code skills, standalone agents and commands, sanitized configs, and Claude–Codex collaboration guides |
 | [AI-Built-Mini-Tools](https://github.com/shengdabai/AI-Built-Mini-Tools) · [live](https://shengdabai.github.io/AI-Built-Mini-Tools/) | 58 offline browser tools built with AI agents using written specs, unit tests &amp; scripted browser checks |
 | [Claude-Code-Plugins](https://github.com/shengdabai/Claude-Code-Plugins) | Daily Claude Code plugins: devflow process guard, decision tracker, secret-shield &amp; task-ledger band |
 | [Agent-Toolforge](https://github.com/shengdabai/Agent-Toolforge) | Ten building blocks for AI agents: 5 MCP servers and 5 Claude / Codex skills |

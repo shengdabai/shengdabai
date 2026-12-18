@@ -28,8 +28,8 @@ Four flagship projects that best capture how I think, build with AI, and share i
     <td width="50%" valign="top">
       <sub><b>02 · AI WORKFLOW TOOLBOX</b></sub>
       <h3>🧰 <a href="https://github.com/shengdabai/Tony-Claude-Code-Skills">Tony-Claude-Code-Skills</a></h3>
-      <p><b>Curated and custom Claude Code skills, standalone agents and commands, and guides for collaborating with Codex.</b></p>
-      <p>The battle-tested local AI workbench behind 75+ public repos — sanitized configs, MCP setups, and one-script install ready to adopt or adapt.</p>
+      <p><b>390+ curated Claude Code skills, 9 agents, 39 commands, sanitized configs &amp; a Codex bridge — auto-indexed from <code>skills/</code>.</b></p>
+      <p>The battle-tested local AI workbench behind 80+ public repos — sanitized configs, MCP setups, and one-script install ready to adopt or adapt.</p>
       <p>👉 <a href="https://github.com/shengdabai/Tony-Claude-Code-Skills#quick-start"><b>Explore &amp; install skills →</b></a></p>
       <p><code>Claude Code</code> <code>Codex</code> <code>Agent Skills</code> <code>MCP</code></p>
     </td>
@@ -76,6 +76,7 @@ flowchart LR
 |---|---|
 | [**CC-Eval**](https://github.com/shengdabai/CC-Eval) | 28 real failure cases (`19 train / 9 held-out test`) measuring cost vs. accuracy across Claude Code `model × effort` settings — pairing `no-pause` against `must-ask`, with model-identity checks, budget guards &amp; offline regression tests |
 | [**AgentProof**](https://github.com/shengdabai/AgentProof) | Local-first snapshot, acceptance-command runner &amp; verifiable evidence pack for AI-assisted code changes |
+| [**vibe-remote**](https://github.com/shengdabai/vibe-remote) | Control AI coding agents &amp; macOS with a $20 Google TV remote — offline voice-driven coding &amp; remote tool approval (Swift) |
 | [**ChineseThinking**](https://github.com/shengdabai/ChineseThinking) | AI Mandarin platform turning 8+ years of classroom pedagogy into daily thinking-pattern micro-challenges + an AI practice partner |
 | [**HSK-Prep-Platform**](https://github.com/shengdabai/HSK-Prep-Platform) | HSK exam-prep web app with leveled content, timed mock exams &amp; spaced-repetition mistake book (Next.js 16 + Supabase + Stripe integration) |
 
@@ -111,7 +112,7 @@ I started teaching in **2018** and have spent the years since working across alm
 
 对我而言，学习 AI 最好的方式不是旁观，而是**在每天高频使用中不断迭代，通过做出真实可用、可测的产品继续学习**。我始终保持好奇心和开放心态，面向未来持续打磨工具与认知：
 
-- **AI 实战与「做中学」飞轮（Z Turns）**：每天使用 Claude Code、Codex、MCP 与主流大模型做真实开发，把踩过的坑沉淀为评测集（`CC-Eval`）、验收证据工具（`AgentProof`）、精选与自研结合的 Skills 工具箱（`Tony-Claude-Code-Skills`），已公开发布 **75+ 个开源仓库**、**630+ 篇日更中英双语长文**与 **20 册 HSK 分级主题教材**。
+- **AI 实战与「做中学」飞轮（Z Turns）**：每天使用 Claude Code、Codex、MCP 与主流大模型做真实开发，把踩过的坑沉淀为评测集（`CC-Eval`）、验收证据工具（`AgentProof`）、390+ 精选与自研 Skills 工具箱（`Tony-Claude-Code-Skills`），已公开发布 **80+ 个开源仓库**、**630+ 篇日更中英双语长文**与 **20 册 HSK 分级主题教材**。
 - **中英文教学、教研与 AI 测评**：2018 年起步于新东方（教授约 3,000 名 K-12 学员、参与教研与师训、部门业绩第一），后独立创办在线语言工作室；曾任 Learnlight 企业中文培训师，累计完成 **2,000+ 小时**一对一高管与精英教学（评分 **5.0/5.0**），服务来自 **埃克森美孚、巴塞罗那足球俱乐部、挪威国家石油（Equinor）、摩根大通、强生、世界银行集团**等 **30+ 跨国企业与机构**的 **100+ 位学员**，并在公司内部参与 **AI 语言测评与 AI 教学工具的开发评估**。
 - **海外留学与国际教育**：在 ApplyBoard 协调中国及亚洲市场的 K-12 国际招生合作、双语研讨会与市场推广，对接加拿大与美国院校。
 - **自媒体、社群运营与商业销售**：操盘过合计**百万级粉丝**内容矩阵与社群运营，辅导 **300+ 创作者**，主导交付 300 万元私董会项目；具备单季 60 万课程销售与 20+ 小微企业/创作者增长咨询经验。
@@ -130,10 +131,10 @@ I started teaching in **2018** and have spent the years since working across alm
 
 ## Full open-source index
 
-75+ public repos across AI workflows, education products, and daily knowledge output. Click any group to browse:
+80+ public repos across AI workflows, education products, and daily knowledge output. Click any group to browse:
 
 <details>
-<summary><b>1 · AI workflows, evals &amp; builder tools (22 repos)</b></summary>
+<summary><b>1 · AI workflows, evals &amp; builder tools (24 repos)</b></summary>
 <br/>
 
 | Project | Highlights |
@@ -141,7 +142,8 @@ I started teaching in **2018** and have spent the years since working across alm
 | [NLPM](https://github.com/shengdabai/NLPM) · [docs](https://shengdabai.github.io/NLPM/) | Fork of `xiaolai/nlpm` adding `/nlpm:advise` (36 product-readiness rules `P01–P36`) &amp; deterministic evidence verifier (`nlpm-advise-verify`) |
 | [CC-Eval](https://github.com/shengdabai/CC-Eval) | 28-case (19 train / 9 test) eval suite measuring cost vs. task accuracy across Claude Code model×effort settings |
 | [AgentProof](https://github.com/shengdabai/AgentProof) | Local-first snapshot, acceptance check &amp; verifiable evidence pack for AI-assisted code changes |
-| [Tony-Claude-Code-Skills](https://github.com/shengdabai/Tony-Claude-Code-Skills) | Curated and custom Claude Code skills, standalone agents and commands, sanitized configs, and Claude–Codex collaboration guides |
+| [Tony-Claude-Code-Skills](https://github.com/shengdabai/Tony-Claude-Code-Skills) | 390+ curated Claude Code skills, 9 agents, 39 commands, sanitized configs &amp; a Codex bridge — auto-indexed from `skills/` |
+| [vibe-remote](https://github.com/shengdabai/vibe-remote) · [android-ai-workbench](https://github.com/shengdabai/android-ai-workbench) | Control AI coding agents &amp; macOS with a $20 Google TV remote (offline voice &amp; remote approval) · turn a spare Android phone into a USB-tethered AI workbench for macOS |
 | [AI-Built-Mini-Tools](https://github.com/shengdabai/AI-Built-Mini-Tools) · [live](https://shengdabai.github.io/AI-Built-Mini-Tools/) | 58 offline browser tools built with AI agents using written specs, unit tests &amp; scripted browser checks |
 | [Claude-Code-Plugins](https://github.com/shengdabai/Claude-Code-Plugins) | Daily Claude Code plugins: devflow process guard, decision tracker, secret-shield &amp; task-ledger band |
 | [Agent-Toolforge](https://github.com/shengdabai/Agent-Toolforge) | Ten building blocks for AI agents: 5 MCP servers and 5 Claude / Codex skills |
